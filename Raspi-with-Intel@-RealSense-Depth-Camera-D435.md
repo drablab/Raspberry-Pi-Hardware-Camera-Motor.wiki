@@ -1,0 +1,10 @@
+Main Reference:
+https://github.com/IntelRealSense/librealsense/blob/master/doc/RaspberryPi3.md
+
+Install [Ubuntu MATE](https://ubuntu-mate.org/) on your Raspberry PI 3.
+
+Follow this page for flashing the .img file onto the raspberri pi SD card as its operating system. 
+https://www.raspberrypi.org/documentation/installation/installing-images/
+
+Cmake install guide:
+https://cmake.org/install/
