@@ -8,3 +8,7 @@ https://www.raspberrypi.org/documentation/installation/installing-images/
 
 Cmake install guide:
 https://cmake.org/install/
+
+Note: 
+Ignore the command with ```rpi-update``` since our OS is Ubuntu MATE not Raspian.  
+Download you own Qt by searching up Google for the latest compatible linux version instead of following the main reference.
