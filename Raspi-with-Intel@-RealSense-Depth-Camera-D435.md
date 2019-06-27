@@ -12,3 +12,4 @@ https://cmake.org/install/
 Note: 
 Ignore the command with ```rpi-update``` since our OS is Ubuntu MATE not Raspian.  
 Download you own Qt by searching up Google for the latest compatible linux version instead of following the main reference.
+Might need to follow instructions on [installing QT Creator](https://www.ics.com/blog/getting-started-qt-and-qt-creator-linux) 
