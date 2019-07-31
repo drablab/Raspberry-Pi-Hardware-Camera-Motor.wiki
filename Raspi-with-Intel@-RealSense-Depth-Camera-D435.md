@@ -1,3 +1,5 @@
+This installation has not yet succeeded, so these are just references.
+
 Main Reference:
 https://github.com/IntelRealSense/librealsense/blob/master/doc/RaspberryPi3.md
 
